@@ -1,0 +1,80 @@
+{{!
+    This file is part of Moodle - https://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+}}
+{{!
+    @template local_accommodation/index
+
+    Students with a passport.
+
+    Example context (json):
+    {
+        "any": true,
+        "cansearch": true,
+        "search": "",
+        "searchurl": "#",
+        "found": true,
+        "students": [
+            {"name": "Sara Student", "picture": "", "agreed": ["25% extra time", "Until 1 June 2027"], "attention": 1, "url": "#"},
+            {"name": "Tom Student", "picture": "", "agreed": ["50% extra time"], "attention": 0, "url": "#"}
+        ],
+        "upload": "#",
+        "add": "#"
+    }
+}}
+{{#any}}
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+    <p class="text-body-secondary mb-0">{{#str}}intro, local_accommodation{{/str}}</p>
+    <div class="d-flex gap-2">
+        <a class="btn btn-outline-secondary" href="{{upload}}">{{#str}}upload, local_accommodation{{/str}}</a>
+        <a class="btn btn-primary" href="{{add}}">{{#str}}add, local_accommodation{{/str}}</a>
+    </div>
+</div>
+{{#cansearch}}
+<form method="get" action="{{searchurl}}" class="d-flex gap-2 mb-3" role="search">
+    <input type="search" name="search" value="{{search}}" class="form-control" aria-label="{{#str}}searchstudents, local_accommodation{{/str}}"
+        placeholder="{{#str}}searchstudents, local_accommodation{{/str}}">
+    <button type="submit" class="btn btn-secondary">{{#str}}search{{/str}}</button>
+</form>
+{{/cansearch}}
+{{#found}}
+<ul class="list-group mb-4">
+    {{#students}}
+    <li class="list-group-item d-flex align-items-center gap-3 p-3 position-relative">
+        <span aria-hidden="true">{{{picture}}}</span>
+        <div class="flex-grow-1">
+            <a class="fw-bold stretched-link" href="{{url}}">{{name}}</a>
+            <div class="text-body-secondary">
+                {{#agreed}}<span class="d-inline-block me-3">{{.}}</span>{{/agreed}}
+            </div>
+        </div>
+        {{#attention}}<span class="badge rounded-pill text-bg-warning">{{#str}}attention, local_accommodation, {{attention}}{{/str}}</span>{{/attention}}
+        {{^attention}}<span class="badge rounded-pill text-bg-success">{{#str}}allgood, local_accommodation{{/str}}</span>{{/attention}}
+    </li>
+    {{/students}}
+</ul>
+{{/found}}
+{{^found}}<p>{{#str}}notfound, local_accommodation{{/str}}</p>{{/found}}
+{{/any}}
+{{^any}}
+<div class="card text-center">
+    <div class="card-body p-5">
+        <h3 class="h4">{{#str}}emptyheading, local_accommodation{{/str}}</h3>
+        <p class="text-body-secondary mb-4">{{#str}}emptytext, local_accommodation{{/str}}</p>
+        <a class="btn btn-primary" href="{{add}}">{{#str}}add, local_accommodation{{/str}}</a>
+        <a class="btn btn-link" href="{{upload}}">{{#str}}upload, local_accommodation{{/str}}</a>
+    </div>
+</div>
+{{/any}}

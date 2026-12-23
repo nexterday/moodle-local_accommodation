@@ -1,0 +1,101 @@
+{{!
+    This file is part of Moodle - https://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+}}
+{{!
+    @template local_accommodation/view
+
+    What the passport of a student does.
+
+    Example context (json):
+    {
+        "name": "Sara Student",
+        "picture": "",
+        "agreed": ["25% extra time", "2 extra days for assignments"],
+        "hasattention": true,
+        "attention": [
+            {
+                "cmid": 6, "name": "Final exam", "course": "Biology", "url": "#", "status": "A teacher set this by hand.",
+                "times": [{"label": "Time limit", "current": "65 mins", "agreed": "75 mins", "less": true}]
+            }
+        ],
+        "courses": [
+            {
+                "course": "Biology",
+                "activities": [
+                    {
+                        "name": "Midterm", "url": "#", "status": "Applied", "isapplied": true,
+                        "times": [{"label": "Time limit", "normal": "60 mins", "current": "75 mins"}]
+                    }
+                ]
+            }
+        ],
+        "nothing": false,
+        "action": "#",
+        "sesskey": "abc",
+        "edit": "#",
+        "export": "#",
+        "back": "#"
+    }
+}}
+<p><a href="{{back}}">{{#str}}pluginname, local_accommodation{{/str}}</a></p>
+<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+    <span aria-hidden="true">{{{picture}}}</span>
+    <div class="flex-grow-1">
+        <h2 class="mb-1">{{name}}</h2>
+        <div class="text-body-secondary">
+            {{#agreed}}<span class="d-inline-block me-3">{{.}}</span>{{/agreed}}
+        </div>
+    </div>
+    <form method="post" action="{{action}}" class="d-flex gap-2">
+        <input type="hidden" name="sesskey" value="{{sesskey}}">
+        <input type="hidden" name="action" value="end">
+        <a class="btn btn-primary" href="{{edit}}">{{#str}}change, local_accommodation{{/str}}</a>
+        <button type="submit" class="btn btn-outline-secondary" data-modal="confirmation" data-modal-title-str='["end", "local_accommodation"]'
+            data-modal-content-str='["endconfirm", "local_accommodation"]' data-modal-yes-button-str='["end", "local_accommodation"]'>{{#str}}end, local_accommodation{{/str}}</button>
+    </form>
+</div>
+
+{{#hasattention}}
+<section class="card border-warning mb-4">
+    <div class="card-body">
+        <h3 class="h5">{{#str}}attentionheading, local_accommodation{{/str}}</h3>
+        <p class="text-body-secondary">{{#str}}attentionintro, local_accommodation{{/str}}</p>
+        {{#attention}}
+        <div class="d-flex flex-wrap align-items-center gap-3 border-top py-3">
+            <div class="flex-grow-1">
+                <a class="fw-bold" href="{{url}}">{{name}}</a> <span class="text-body-secondary">{{course}}</span>
+                <div>{{status}}</div>
+                {{#times}}
+                <div class="text-body-secondary">
+                    {{label}}: {{current}}{{#less}} <strong class="text-body">{{#str}}insteadof, local_accommodation, {{agreed}}{{/str}}</strong>{{/less}}
+                </div>
+                {{/times}}
+            </div>
+            <form method="post" action="{{action}}">
+                <input type="hidden" name="sesskey" value="{{sesskey}}">
+                <input type="hidden" name="action" value="takeover">
+                <input type="hidden" name="cmid" value="{{cmid}}">
+                <button type="submit" class="btn btn-secondary" data-modal="confirmation" data-modal-title-str='["takeover", "local_accommodation"]'
+            data-modal-content-str='["takeoverconfirm", "local_accommodation"]' data-modal-yes-button-str='["takeover", "local_accommodation"]'>{{#str}}takeover, local_accommodation{{/str}}</button>
+            </form>
+        </div>
+        {{/attention}}
+    </div>
+</section>
+{{/hasattention}}
+
+{{> local_accommodation/activities }}
+{{^nothing}}<p><a href="{{export}}">{{#str}}export, local_accommodation{{/str}}</a></p>{{/nothing}}
