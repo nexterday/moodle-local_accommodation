@@ -70,6 +70,36 @@ final class upload_test extends advanced_testcase {
         $upload->save();
     }
 
+    public function test_list_in_another_encoding(): void {
+        $this->resetAfterTest();
+        $generator = $this->getDataGenerator();
+        $generator->create_user(['idnumber' => 'ÜX1']);
+        $other = $generator->create_user(['idnumber' => 'X1']);
+        $list = "idnumber,extratime\nÜX1,25\n";
+        $this->assertArrayNotHasKey((int)$other->id, (new upload($list))->agreements);
+        $upload = new upload(mb_convert_encoding($list, 'ISO-8859-1', 'UTF-8'));
+        $this->assertSame([], $upload->agreements);
+        $this->assertSame([get_string('uploadencoding', 'local_accommodation')], $upload->errors);
+    }
+
+    public function test_guest_gets_no_passport(): void {
+        $this->resetAfterTest();
+        $upload = new upload("username,extratime\nguest,25\n");
+        $this->assertSame([], $upload->agreements);
+        $this->assertCount(1, $upload->errors);
+    }
+
+    public function test_last_day_in_the_time_zone_of_the_user(): void {
+        $this->resetAfterTest();
+        $this->setTimezone('Europe/Zurich', 'Europe/Zurich');
+        foreach (['Pacific/Auckland', 'America/New_York', 'Europe/Zurich'] as $timezone) {
+            $this->setUser($this->getDataGenerator()->create_user(['timezone' => $timezone]));
+            $end = profiles::end_of_day(make_timestamp(2027, 7, 31));
+            $local = date_create("@$end")->setTimezone(new \DateTimeZone($timezone));
+            $this->assertSame('2027-07-31 23:59:59', $local->format('Y-m-d H:i:s'));
+        }
+    }
+
     public function test_students_do_not_see_hidden_activities(): void {
         $this->resetAfterTest();
         $this->setAdminUser();

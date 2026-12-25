@@ -65,6 +65,17 @@ class profiles {
     }
 
     /**
+     * The last second of a day, in the time zone of the person who entered it.
+     *
+     * @param int $time any moment of that day
+     * @return int
+     */
+    public static function end_of_day(int $time): int {
+        $day = usergetdate($time);
+        return make_timestamp($day['year'], $day['mon'], $day['mday'], 23, 59, 59);
+    }
+
+    /**
      * Ends the agreement and takes back what the passport did, except in activities that are over.
      *
      * @param int $userid
