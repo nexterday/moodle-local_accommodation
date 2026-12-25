@@ -45,7 +45,7 @@ if ($form->is_cancelled()) {
 $data = $form->get_data();
 if ($data) {
     // The last day still counts.
-    $timeend = $data->timeend ? strtotime('tomorrow', $data->timeend) - 1 : 0;
+    $timeend = $data->timeend ? profiles::end_of_day((int)$data->timeend) : 0;
     profiles::save((int)$data->userid, (int)$data->extratime, (int)$data->extradays, $timeend);
     redirect(
         new moodle_url('/local/accommodation/view.php', ['userid' => $data->userid]),

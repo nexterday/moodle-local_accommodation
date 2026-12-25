@@ -110,6 +110,7 @@ $string['upload'] = 'Upload a list';
 $string['uploadcolumns'] = 'The first line needs one of the columns username, email or idnumber, and extratime or extradays.';
 $string['uploaddate'] = 'Line {$a->line}: the date for {$a->student} must look like 2027-07-31.';
 $string['uploaded'] = '{$a} passports saved. They are applied within a few minutes.';
+$string['uploadencoding'] = 'The letters of this file cannot be read. Save it as "CSV UTF-8" and upload it again.';
 $string['uploaderrors'] = 'Nothing was saved. Please correct the list and upload it again.';
 $string['uploadexample'] = 'Example';
 $string['uploadformat'] = 'A CSV file with one line per student. An agreement that already exists is replaced. Do not include reasons or diagnoses.';

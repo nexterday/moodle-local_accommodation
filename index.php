@@ -29,7 +29,7 @@ require_once('../../config.php');
 require_once($CFG->libdir . '/adminlib.php');
 
 $search = trim(optional_param('search', '', PARAM_TEXT));
-$page = optional_param('page', 0, PARAM_INT);
+$page = max(0, optional_param('page', 0, PARAM_INT));
 $perpage = 25;
 admin_externalpage_setup('local_accommodation');
 $url = new moodle_url('/local/accommodation/index.php', $search === '' ? [] : ['search' => $search]);

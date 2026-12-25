@@ -42,6 +42,11 @@ class upload {
     public function __construct(string $content) {
         global $CFG;
         require_once($CFG->libdir . '/csvlib.class.php');
+        if (!mb_check_encoding($content, 'UTF-8')) {
+            // Moodle drops letters it cannot read, and the rest of a number can belong to another student.
+            $this->errors[] = get_string('uploadencoding', 'local_accommodation');
+            return;
+        }
         $id = \csv_import_reader::get_new_iid('local_accommodation');
         $reader = new \csv_import_reader($id, 'local_accommodation');
         $first = strtok($content, "\n");
@@ -78,7 +83,7 @@ class upload {
         $extradays = self::number($row['extradays'] ?? '', 365);
         $timeend = self::date($row['until'] ?? '');
         $error = match (true) {
-            count($users) !== 1 => 'uploadunknown',
+            count($users) !== 1 || isguestuser(key($users)) => 'uploadunknown',
             $extratime === null || $extradays === null || !($extratime + $extradays) => 'uploadnumber',
             $timeend === null => 'uploaddate',
             isset($this->agreements[key($users)]) => 'uploadtwice',
@@ -118,7 +123,7 @@ class upload {
         if (!preg_match('/^(\d{4})-(\d{2})-(\d{2})$/', $value, $part) || !checkdate((int)$part[2], (int)$part[3], (int)$part[1])) {
             return null;
         }
-        return make_timestamp((int)$part[1], (int)$part[2], (int)$part[3], 23, 59, 59);
+        return profiles::end_of_day(make_timestamp((int)$part[1], (int)$part[2], (int)$part[3]));
     }
 
     /**

@@ -7,6 +7,13 @@ This file is part of Moodle - https://moodle.org/
 
 # Changelog
 
+## 0.1.1 - 2026-12-25
+
+- A list that is not saved as UTF-8 is refused. Letters such as "Ü" were dropped before, so an ID number could match another student.
+- The last day of a passport now ends at midnight in the time zone of the person who entered it, not in that of the server.
+- A list can no longer give a passport to the guest user.
+- The overview no longer fails with a negative page number in the address.
+
 ## 0.1.0
 
 First public release, for testing.
