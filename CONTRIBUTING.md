@@ -15,6 +15,8 @@ Bug reports, ideas and pull requests are welcome. Please open an issue before yo
 - An exception made by a person must never be changed. This rule is not up for discussion.
 - Put every text for users in the language file, sorted alphabetically. Keep it short and plain.
 
+What to try by hand is in the [test plan](docs/TEST_PLAN.md). Every fixed bug adds or changes a case there.
+
 ## Another activity type
 
 Add a class to `classes/local/activity/` that extends `base`, and its name to `base::TYPES`. Add its override events to

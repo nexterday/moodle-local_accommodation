@@ -124,6 +124,16 @@ protection officer who gets access. Export and deletion through Moodle's privacy
 says *that* a passport was changed, not what it says. If you delete only the data of this plugin, the times it has set stay in
 the quizzes and assignments. To take them back, end the passport first.
 
+## Quality
+
+| What | How much (version 0.1.1) |
+| --- | --- |
+| Unit tests | 31 tests with up to 161 checks, on Moodle 4.5 with MariaDB, 5.0 and 5.3 with PostgreSQL |
+| Browser tests | 5 scenarios with 80 steps in Chrome, on Moodle 4.5, 5.0 and 5.3 |
+| Trial on a running site | 13 times compared with a calculation by hand, no difference |
+
+Not tested: a whole exam period with real students, MySQL. These numbers do not replace a trial on your own site. The [test plan](docs/TEST_PLAN.md) says how to repeat the tests.
+
 ## Please know before you use it
 
 - **This is an early release (alpha).** Try it on a test site first, and check the times before important exams.
