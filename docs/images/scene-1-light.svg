@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" role="img" aria-labelledby="t">
+<title id="t">Three steps. Sara joins a course with quizzes of 60, 40 and 20 minutes. The plugin adds a quarter, so she has 75, 50 and 25 minutes. The teacher adds a fourth quiz of 30 minutes, and Sara has 38 minutes there.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="16" y="4" width="191" height="24" fill="#ffffff"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">1 Sara joins late</text>
+<text x="20" y="66" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 1</text>
+<path d="M90 61h87.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<text x="268" y="66" font-size="15" font-weight="700" fill="#1f2328" text-anchor="end" xml:space="preserve">60 min</text>
+<text x="20" y="100" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 2</text>
+<path d="M90 95h58.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<text x="268" y="100" font-size="15" font-weight="700" fill="#1f2328" text-anchor="end" xml:space="preserve">40 min</text>
+<text x="20" y="134" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 3</text>
+<path d="M90 129h29.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<text x="268" y="134" font-size="15" font-weight="700" fill="#1f2328" text-anchor="end" xml:space="preserve">20 min</text>
+<text x="20" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The course has three</text>
+<text x="20" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">quizzes already.</text>
+<path d="M303 147l-12-9v18z" fill="#59636e"/>
+<rect x="308" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="322" y="4" width="232" height="24" fill="#ffffff"/>
+<text x="330" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">2 extra time is added</text>
+<text x="326" y="66" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 1</text>
+<path d="M396 61h87.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M486.0 61h18.75" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="574" y="66" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">75 min</text>
+<text x="326" y="100" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 2</text>
+<path d="M396 95h58.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M457.0 95h11.5" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="574" y="100" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">50 min</text>
+<text x="326" y="134" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 3</text>
+<path d="M396 129h29.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M428.0 129h4.25" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="574" y="134" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">25 min</text>
+<text x="326" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">The agreement follows her</text>
+<text x="326" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">into the course.</text>
+<path d="M609 147l-12-9v18z" fill="#59636e"/>
+<rect x="614" y="16" width="284" height="242" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="628" y="4" width="140" height="24" fill="#ffffff"/>
+<text x="636" y="22" font-size="17" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">3 a new quiz</text>
+<text x="632" y="66" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 1</text>
+<path d="M702 61h87.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M792.0 61h18.75" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="880" y="66" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">75 min</text>
+<text x="632" y="100" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 2</text>
+<path d="M702 95h58.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M763.0 95h11.5" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="880" y="100" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">50 min</text>
+<text x="632" y="134" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 3</text>
+<path d="M702 129h29.0" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M734.0 129h4.25" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="880" y="134" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">25 min</text>
+<text x="632" y="168" font-size="15" font-weight="700" fill="#1f2328" text-anchor="start" xml:space="preserve">Quiz 4</text>
+<path d="M702 163h43.5" fill="none" stroke="#8c959f" stroke-width="15"/>
+<path d="M748.5 163h8.6" fill="none" stroke="#0f766e" stroke-width="15"/>
+<text x="880" y="168" font-size="15" font-weight="700" fill="#0f766e" text-anchor="end" xml:space="preserve">38 min</text>
+<text x="632" y="208" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">It gets extra time, too.</text>
+<text x="632" y="231" font-size="16" font-weight="400" fill="#1f2328" text-anchor="start" xml:space="preserve">Nobody has to think of it.</text>
+</g>
+</svg>
