@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 358" role="img" aria-labelledby="t">
+<title id="t">Use Moodle&#x27;s own exceptions: Quiz, calendar and timeline work as usual. Cost: Teachers can see that a student has other times. Never change an exception made by a person: Teachers keep the last word. Cost: It may give less than agreed; the office sees a notice. Do not store a reason: Teachers need the times, not the cause. Cost: The office must record it elsewhere. Leave finished activities alone: Work handed in on time must not become late. Cost: A late agreement does not change the past.</title>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+<rect x="2" y="16" width="896" height="338" fill="none" stroke="#6e7681" stroke-width="1.6"/>
+<rect x="16" y="4" width="78" height="24" fill="#0d1117"/>
+<text x="24" y="22" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">design</text>
+<text x="24" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">decision</text>
+<text x="306" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">reason</text>
+<text x="596" y="62" font-size="17" font-weight="700" fill="#5eead4" text-anchor="start" xml:space="preserve">cost</text>
+<path d="M24 78H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="104" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Use Moodle&#x27;s own</text>
+<text x="24" y="126" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">exceptions</text>
+<text x="306" y="104" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Quiz, calendar and</text>
+<text x="306" y="126" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">timeline work as usual</text>
+<text x="596" y="104" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">Teachers can see that a</text>
+<text x="596" y="126" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">student has other times</text>
+<path d="M24 140H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="166" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Never change an</text>
+<text x="24" y="188" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">exception made by a</text>
+<text x="24" y="210" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">person</text>
+<text x="306" y="166" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Teachers keep the</text>
+<text x="306" y="188" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">last word</text>
+<text x="596" y="166" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">It may give less than</text>
+<text x="596" y="188" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">agreed; the office sees</text>
+<text x="596" y="210" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">a notice</text>
+<path d="M24 224H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="250" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Do not store a reason</text>
+<text x="306" y="250" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Teachers need the</text>
+<text x="306" y="272" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">times, not the cause</text>
+<text x="596" y="250" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">The office must record</text>
+<text x="596" y="272" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">it elsewhere</text>
+<path d="M24 286H876" fill="none" stroke="#6e7681" stroke-width="2" stroke-dasharray="2 6"/>
+<text x="24" y="312" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">Leave finished</text>
+<text x="24" y="334" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start" xml:space="preserve">activities alone</text>
+<text x="306" y="312" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">Work handed in on time</text>
+<text x="306" y="334" font-size="17" font-weight="400" fill="#e6edf3" text-anchor="start" xml:space="preserve">must not become late</text>
+<text x="596" y="312" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">A late agreement does</text>
+<text x="596" y="334" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start" xml:space="preserve">not change the past</text>
+</g>
+</svg>

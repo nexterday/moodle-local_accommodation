@@ -16,7 +16,7 @@ teacher later moves a date, some of them are wrong, and often nobody notices bef
 With this plugin, the support office enters the agreement once. The plugin then sets the times in all courses of the student, and
 corrects them when something changes.
 
-![Figure 1. On the left one agreement with 25 percent extra time and 2 extra days. On the right the times calculated from it for three quizzes and one assignment.](docs/images/figure-1.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/figure-1-dark.svg"><img src="docs/images/figure-1-light.svg" width="100%" alt="Figure 1. One agreement for Sara, 25 percent extra time and 2 extra days, gives three results. A quiz of 60 minutes becomes 75 minutes, a quiz of 40 minutes becomes 50 minutes, and an assignment due on 12 May is due on 14 May."></picture>
 
 *Figure 1. One entry gives the right time in every course. Extra time is rounded up to a full minute. The data are an example.*
 
@@ -25,12 +25,7 @@ corrects them when something changes.
 
 ## Design
 
-| Decision | Reason | Cost |
-|:--|:--|:--|
-| Use Moodle's own exceptions | Quiz, calendar and timeline work as usual | Teachers can see that a student has other times |
-| Never change an exception made by a person | Teachers keep the last word | It may give less than agreed; the office sees a notice |
-| Do not store a reason | Teachers need the times, not the cause | The office must record it elsewhere |
-| Leave finished activities alone | Work handed in on time must not become late | A late agreement does not change the past |
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/table-design-dark.svg"><img src="docs/images/table-design-light.svg" width="100%" alt="Use Moodle's own exceptions: Quiz, calendar and timeline work as usual. Cost: Teachers can see that a student has other times. Never change an exception made by a person: Teachers keep the last word. Cost: It may give less than agreed; the office sees a notice. Do not store a reason: Teachers need the times, not the cause. Cost: The office must record it elsewhere. Leave finished activities alone: Work handed in on time must not become late. Cost: A late agreement does not change the past."></picture>
 
 New activities, changed dates, group changes and late enrolments are followed too. The [exact rules](docs/reference.md#the-rules)
 are short.
