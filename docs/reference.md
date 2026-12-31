@@ -14,6 +14,14 @@
 - More time counts at once, even during a running attempt. Less time waits until the attempt is finished.
 - When the agreement ends, the times go back to normal by themselves.
 
+New activities, changed dates, group changes and late enrolments are followed too.
+
+## Design
+
+Four decisions, and what each of them costs:
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/table-design-dark.svg"><img src="images/table-design-light.svg" width="100%" alt="Use Moodle's own exceptions: Quiz, calendar and timeline work as usual. Cost: Teachers can see that a student has other times. Never change an exception made by a person: Teachers keep the last word. Cost: It may give less than agreed; the office sees a notice. Do not store a reason: Teachers need the times, not the cause. Cost: The office must record it elsewhere. Leave finished activities alone: Work handed in on time must not become late. Cost: A late agreement does not change the past."></picture>
+
 ## Installation
 
 Moodle 4.5 or later is required.
